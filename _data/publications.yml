@@ -97,51 +97,31 @@
     - label: Code
       url: https://github.com/LAMDA-RL/HVD
 
-- id: shore-rl
+- id: egomirror
   group: review
-  title: "SHORE-RL: Shortening Effective Horizons for Long-Horizon Residual Reinforcement Learning"
+  title: "EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data"
   authors:
-    - "Jiaming Wang"
+    - "Hongwei Fan"
+    - "Xinyu Wang"
     - "Chenbo Xin"
-    - "Yunpeng Mei"
-    - "Hongjie Cao"
-    - "Yuze Wang"
-    - "Boxuan Zhang"
-    - "Yihan Zhou"
-    - "Chenyu Wang"
-    - "Hailing Fu"
-    - "Gang Wang"
-  co_first_authors:
-    - "Jiaming Wang"
-    - "Chenbo Xin"
-  venue: "IEEE Robotics and Automation Letters"
+    - "Yuxuan Yao"
+    - "Chengwei Zhang"
+    - "Yuxing Long"
+    - "Jiafeng Xu"
+    - "Xiaoqi Li"
+    - "Hao Dong"
+  venue: "Arxiv 2026"
   status: "Under review"
-  affiliation: "BIT · ByteDance Seed"
-  image: /assets/image/papers/SHORE-RL.jpg
-  image_alt: "Overview of the SHORE-RL framework for whole-body control"
-
-
-- id: mode-coverage
-  group: review
-  title: "Mode-Coverage Learnability of Data-Free Neural Samplers"
-  authors:
-    - "Yunpeng Mei"
-    - "Xiaowen Zhu"
-    - "Boxuan Zhang"
-    - "Chenbo Xin"
-    - "Yuze Wang"
-    - "Hongjie Cao"
-    - "Jiamin Wang"
-    - "Hailing Fu"
-    - "Gang Wang"
-  co_first_authors:
-    - "Yunpeng Mei"
-    - "Xiaowen Zhu"
-  venue: "AAAI 2027"
-  status: "Under review"
-  affiliation: "BIT"
-  image: /assets/image/papers/mode-coverage.jpg
-  image_alt: "Overview of the mode-coverage framework for whole-body control"
+  affiliation: "Peking University · Primebot"
+  image: /assets/image/papers/EgoMirror.jpg
+  image_alt: "Overview of the EgoMirror framework for whole-body control"
+  links:
+    - label: Paper
+      url: https://arxiv.org/abs/2611.35934
+    - label: Project
+      url: https://egomirror.github.io
+    - label: Code
+      url: https://github.com/EgoMirror/EgoMirror
 
 - id: llm4robot-bench
   group: review
@@ -183,23 +163,6 @@
     - label: Code
       url: https://github.com/LLM4Robot/LLM4Robot-Bench
 
-- id: incomplete-actions
-  group: review
-  title: "Learning from Incomplete Actions: Interval Motion Supervision for Vision-Language-Action Policies"
-  authors:
-    - "Yunpeng Mei"
-    - "Chenyu Wang"
-    - "Xiaowen Zhu"
-    - "Chenbo Xin"
-    - "Hongjie Cao"
-    - "Yiyuan Li"
-    - "Chengye Zhang"
-    - "YuAn Wang"
-    - "Gang Wang"
-  venue: "Arxiv 2026"
-  status: "Under review"
-  affiliation: "BIT · ByteDance Seed"
-  image: /assets/image/papers/Incomplete_Actions.jpg
-  image_alt: "Overview of the Incomplete_Actions framework for whole-body control"
+
 
 
