@@ -25,7 +25,7 @@
   links:
     - label: Paper
       url: https://openreview.net/forum?id=hU5qsz0CsX
-    - label: arXiv
+    - label: ArXiv
       url: https://arxiv.org/abs/2610.30107
 
 - id: mode-coverage
@@ -80,7 +80,7 @@
   links:
     - label: Paper
       url: https://openreview.net/forum?id=ZHqszixmfx
-    - label: arXiv
+    - label: ArXiv
       url: https://arxiv.org/abs/2606.04968
 
 - id: hvd
@@ -137,12 +137,37 @@
   image: /assets/image/papers/EgoMirror.jpg
   image_alt: "Overview of the EgoMirror framework for whole-body control"
   links:
-    - label: Paper
+    - label: ArXiv
       url: https://arxiv.org/abs/2611.35934
     - label: Project
       url: https://egomirror.github.io
     - label: Code
       url: https://github.com/EgoMirror/EgoMirror
+
+- id: incomplete-actions
+  group: review
+  title: "Learning from Incomplete Actions: Interval Motion Supervision for Vision-Language-Action Policies"
+  authors:
+    - "Yunpeng Mei"
+    - "Chenyu Wang"
+    - "Xiaowen Zhu"
+    - "Chenbo Xin"
+    - "Hongjie Cao"
+    - "Yiyuan Li"
+    - "Chengye Zhang"
+    - "YuAn Wang"
+    - "Gang Wang"
+  co_first_authors:
+    - "Yunpeng Mei"
+    - "Chenyu Wang"
+  venue: "Arxiv 2026"
+  status: "Under review"
+  affiliation: "BIT"
+  image: /assets/image/papers/Incomplete_Actions.jpg
+  image_alt: "Overview of the Incomplete_Actions framework for whole-body control"
+  links:
+    - label: ArXiv
+      url: https://arxiv.org/pdf/2611.27171
 
 - id: llm4robot-bench
   group: review
@@ -177,7 +202,7 @@
   image: /assets/image/papers/llm4robot-bench.jpg
   image_alt: "Overview of the LLM4Robot-Bench evaluation and task hierarchy"
   links:
-    - label: Paper
+    - label: ArXiv
       url: https://arxiv.org/abs/2610.34527
     - label: Project
       url: https://llm4robot.github.io/bench/
